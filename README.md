@@ -5,8 +5,18 @@
 </picture>
 </p>
 
-<p align="center"><b>Gourav Balyan</b> · Student building AI-powered business solutions · Exploring AI automation &amp; business workflows · Learning in public</p>
-<p align="center"><a href="mailto:gouravbalyan.work@gmail.com"><img src="./assets/links/email.svg" alt="gouravbalyan.work@gmail.com" height="28"></a> <a href="https://www.linkedin.com/in/gouravofficial/"><img src="./assets/links/linkedin.svg" alt="LinkedIn" height="28"></a></p>
+<table>
+  <tr>
+    <td width="170" align="center" valign="middle">
+      <img src="./assets/ascii-portrait.png" alt="Gourav Balyan ASCII portrait" width="145">
+    </td>
+    <td valign="middle">
+      <p><b>Gourav Balyan</b></p>
+      <p>Student building AI-powered business solutions · Exploring AI automation &amp; business workflows · Learning in public</p>
+      <p><a href="mailto:gouravbalyan.work@gmail.com"><img src="./assets/links/email.svg" alt="gouravbalyan.work@gmail.com" height="28"></a> <a href="https://www.linkedin.com/in/gouravofficial/"><img src="./assets/links/linkedin.svg" alt="LinkedIn" height="28"></a></p>
+    </td>
+  </tr>
+</table>
 
 **In focus.** I build business-focused tools that turn operational data into useful products. My projects explore revenue operations and payroll intelligence, alongside my studies in AI & Cybersecurity at IIT Patna.
 
