@@ -1,68 +1,49 @@
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/linkedin-hero.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/linkedin-hero.svg">
-  <img alt="Gourav Balyan Profile" src="./assets/linkedin-hero.svg" width="100%" style="margin: 0; padding: 0; display: block;" />
-</picture>
-
-<br/>
-
-<a href="https://www.linkedin.com/in/gouravofficial/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://github.com/gourav-balyan"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-
-</div>
-
----
-
-## 💼 Professional Experience
-
-### Lead AI Orchestrator & Product Architect
-**Hackknow (Startup)** • *Core Early Member* <br>
-*Mid March 2026 – Early May 2026*
-- Spearheaded the architectural design of the core AI orchestration engine from scratch.
-- Engineered autonomous enterprise workflows, scaling internal operations rapidly.
-
-### Data Product Architect
-**Independent Build Series** • *High-Volume Systems* <br>
-*Mar 2026 – Apr 2026*
-- Engineered **Corporate_Payroll_Burn_Engine**: High-volume financial risk intelligence.
-- Architected **Enterprise_RevOps_Terminal**: Zero-latency cohort comparison engine.
-- Directed AI-driven Python logic to process 4.8M rows of market data in sub-10s execution.
-
----
-
-## 🎓 Academic Background
-
-**Indian Institute of Technology (IIT) Patna** <br>
-Hybrid BS in **AI & Cybersecurity** | *Jul 2026 – Jul 2030 (Expected)* • **CURRENT**
-
-**I.T.B.P. Public School** <br>
-10th & 12th Class • Sec:16-B, Dwarka, Delhi
-
----
-
-## 🚀 Professional Capabilities & Skills
-
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Architecture-FF6F00?style=for-the-badge&logo=amazonaws&logoColor=white" alt="Architecture"/>
-  <img src="https://img.shields.io/badge/Data_Engineering-238636?style=for-the-badge&logo=apacheairflow&logoColor=white" alt="Data Engineering"/>
-  <img src="https://img.shields.io/badge/AI_Orchestration-58A6FF?style=for-the-badge&logo=openai&logoColor=white" alt="AI Orchestration"/>
-  <img src="https://img.shields.io/badge/Cybersecurity-a371f7?style=for-the-badge&logo=hackthebox&logoColor=white" alt="Cybersecurity"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-hero-dark.svg">
+  <img alt="Gourav Balyan: Student building AI-powered business solutions · Exploring AI automation &amp; business workflows · Learning in public. Cinematic title card: a camera's autofocus hunts through notifications, open tabs and a sticky note reading “what if I rewrote it in Rust?”, then locks onto the name." src="./assets/adhd-hero-light.svg" width="100%">
+</picture>
 </p>
 
-- **AI Code Orchestration**: Designing autonomous workflows & agentic LLM infrastructure.
-- **Data Product Architecture**: Engineering high-volume ETL pipelines with sub-second execution speeds.
-- **Business Logic Translation**: Bridging corporate operations with scalable, automated logic models.
-- **Cybersecurity (Ongoing)**: Exploring system hardening, threat modeling, and secure architectures.
+<p align="center"><b>Gourav Balyan</b> · Student building AI-powered business solutions · Exploring AI automation &amp; business workflows · Learning in public</p>
+<p align="center"><a href="mailto:gouravbalyan.work@gmail.com"><img src="./assets/links/email.svg" alt="gouravbalyan.work@gmail.com" height="28"></a> <a href="https://www.linkedin.com/in/gouravofficial/"><img src="./assets/links/linkedin.svg" alt="LinkedIn" height="28"></a></p>
 
----
+**In focus.** I build business-focused tools that turn operational data into useful products. My projects explore revenue operations and payroll intelligence, alongside my studies in AI & Cybersecurity at IIT Patna.
 
-## 📊 GitHub Stats
+**Currently hyperfocused on:** exploring practical AI automation for business workflows and continuing to learn in public.
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=Gourav-Balyan&theme=transparent&hide_border=true&title_color=58a6ff&text_color=c9d1d9&ring=58a6ff&fire=58a6ff&currStreakLabel=c9d1d9" alt="GitHub Streak" />
-  <br/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Gourav-Balyan&theme=transparent" alt="Top Languages" />
-</div>
+#### Signal
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-signal-dark.svg">
+  <img alt="The last 365 days as a seismograph: 236 contributions on 32 active days, biggest hyperfocus episode 2 days and 89 contributions. Longest streak 3 days, 7 stars, 2 followers, 1 years on GitHub. Languages: HTML 100%." src="./assets/adhd-signal-light.svg" width="100%">
+</picture>
+</p>
+
+<details>
+<summary><sub>Reading the signal</sub></summary>
+
+- **Seismograph:** one swing of the pen per day of the last 365. The bigger the swing, the busier the day. Orange bands mark hyperfocus episodes, the most intense runs of back-to-back busy days. The biggest, HF-1, ran 2 days and logged 89 contributions.
+- **Time, as experienced:** there are two times, now and not now. The bars under the clock are contributions by weekday (busiest: Thu).
+- **Counters:** longest streak, contributions in the last 12 months, active days, stars, followers and years on GitHub.
+- **Dopamine by source:** language share by bytes across public repositories.
+- **The opening shot:** autofocus hunts through the noise, then locks on. The out-of-focus lights behind it are the last 12 months, one per month; bigger and brighter means busier.
+
+<sub>ADHD isn’t a shortage of attention. Attention goes where interest is, and when it gets there it locks on hard. Artwork: original animated SVG, generated by README Templates · template: ADHD. Motion stops if your system asks for reduced motion.</sub>
+
+</details>
+
+#### Open tabs
+
+- `TAB 01` **[Corporate_Payroll_Burn_Engine](https://github.com/Gourav-Balyan/Corporate_Payroll_Burn_Engine)** · Engineered a financial intelligence dashboard tracking payroll cash burn and bonus liabilities for 5,000 employees. Translated Excel data models into a live web app using HTML, Chart.js, and dynamic filters to isolate cost centers and expose financial risk.  
+  <sub>HTML · ★ 3</sub>
+- `TAB 02` **[Enterprise_RevOps_Terminal](https://github.com/Gourav-Balyan/Enterprise_RevOps_Terminal)** · Fully AI-architected Enterprise RevOps terminal built with Vanilla JS and Chart.js. Processes 12,000 customer records client-side for zero latency. Features a Cohort Comparison Engine to analyze LTV to CAC ratios and flag churn. Engineered entirely via Business Knowledge, AI orchestration and prompt architecture.  
+  <sub>HTML · ★ 3</sub>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-end-dark.svg">
+  <img alt="A film slate snaps shut: that's a wrap. Thanks for your attention. I know it’s a limited resource." src="./assets/adhd-end-light.svg" width="100%">
+</picture>
+</p>
